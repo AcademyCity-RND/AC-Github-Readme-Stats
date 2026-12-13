@@ -37,35 +37,35 @@
   "eslint": {
     "current": "9.39.5",
     "wanted": "9.39.5",
-    "latest": "10.15.0",
+    "latest": "10.16.0",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/eslint"
   },
   "eslint-plugin-jsdoc": {
     "current": "61.7.1",
     "wanted": "61.7.1",
-    "latest": "65.5.5",
+    "latest": "65.7.5",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/eslint-plugin-jsdoc"
   },
   "globals": {
     "current": "16.5.0",
     "wanted": "16.5.0",
-    "latest": "17.14.0",
+    "latest": "17.15.0",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/globals"
   },
   "js-yaml": {
-    "current": "4.3.2",
-    "wanted": "4.3.2",
-    "latest": "5.5.0",
+    "current": "4.3.3",
+    "wanted": "4.3.3",
+    "latest": "5.6.0",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/js-yaml"
   },
   "lint-staged": {
     "current": "16.4.0",
     "wanted": "16.4.0",
-    "latest": "17.6.2",
+    "latest": "17.7.0",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/lint-staged"
   },

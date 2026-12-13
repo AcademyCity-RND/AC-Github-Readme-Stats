@@ -107,15 +107,11 @@
       "effects": [
         "jest"
       ],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/core"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "@jest/expect": {
       "name": "@jest/expect",
@@ -158,15 +154,11 @@
       "effects": [
         "@jest/core"
       ],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/reporters"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "@jest/transform": {
       "name": "@jest/transform",
@@ -176,21 +168,13 @@
         "babel-plugin-istanbul"
       ],
       "effects": [
-        "@jest/core",
-        "@jest/reporters",
-        "jest-runner",
-        "jest-runtime",
         "jest-snapshot"
       ],
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/transform"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "babel-jest": {
       "name": "babel-jest",
@@ -200,9 +184,7 @@
         "@jest/transform",
         "babel-plugin-istanbul"
       ],
-      "effects": [
-        "jest-config"
-      ],
+      "effects": [],
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/babel-jest"
@@ -224,11 +206,7 @@
       "nodes": [
         "node_modules/babel-plugin-istanbul"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "glob": {
       "name": "glob",
@@ -236,7 +214,7 @@
       "isDirect": false,
       "via": [
         {
-          "source": 1244013,
+          "source": 1250742,
           "name": "glob",
           "dependency": "glob",
           "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
@@ -249,7 +227,42 @@
             "score": 0,
             "vectorString": null
           },
-          "range": ">=9.0.0 <=14.0.1"
+          "range": ">=9.0.0 <13.0.7"
+        },
+        {
+          "source": 1250818,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+          "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-400",
+            "CWE-405",
+            "CWE-770"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=13.0.5 <=14.0.5"
+        },
+        {
+          "source": 1251594,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-20",
+            "CWE-693"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=14.0.5"
         },
         "minimatch"
       ],
@@ -259,16 +272,12 @@
         "jest-runtime",
         "test-exclude"
       ],
-      "range": "9.0.0 - 14.0.1",
+      "range": "<=14.0.5",
       "nodes": [
         "node_modules/glob",
         "node_modules/test-exclude/node_modules/glob"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "jest": {
       "name": "jest",
@@ -279,15 +288,11 @@
         "jest-cli"
       ],
       "effects": [],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "jest-circus": {
       "name": "jest-circus",
@@ -299,7 +304,7 @@
         "jest-snapshot"
       ],
       "effects": [],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-circus"
       ],
@@ -314,7 +319,7 @@
         "jest-config"
       ],
       "effects": [],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-cli"
       ],
@@ -333,7 +338,7 @@
       "effects": [
         "jest-cli"
       ],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-config"
       ],
@@ -362,7 +367,7 @@
         "jest-runtime"
       ],
       "effects": [],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-runner"
       ],
@@ -382,7 +387,7 @@
         "jest-circus",
         "jest-runner"
       ],
-      "range": ">=30.0.0-alpha.1",
+      "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-runtime"
       ],
@@ -397,7 +402,6 @@
       ],
       "effects": [
         "@jest/expect",
-        "jest-circus",
         "jest-resolve-dependencies"
       ],
       "range": ">=30.5.0",
@@ -426,22 +430,35 @@
             "vectorString": null
           },
           "range": ">=7.0.0 <11.0.1"
+        },
+        {
+          "source": 1251034,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-116"
+          ],
+          "cvss": {
+            "score": 5.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+          },
+          "range": ">=7.4.0 <=11.0.7"
         }
       ],
       "effects": [
-        "glob"
+        "glob",
+        "test-exclude"
       ],
-      "range": "7.0.0 - 11.0.0",
+      "range": "7.0.0 - 11.0.7",
       "nodes": [
         "node_modules/glob/node_modules/minimatch",
         "node_modules/test-exclude/node_modules/glob/node_modules/minimatch",
         "node_modules/test-exclude/node_modules/minimatch"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "test-exclude": {
       "name": "test-exclude",
@@ -458,11 +475,7 @@
       "nodes": [
         "node_modules/test-exclude"
       ],
-      "fixAvailable": {
-        "name": "jest",
-        "version": "29.7.0",
-        "isSemVerMajor": true
-      }
+      "fixAvailable": true
     },
     "undici": {
       "name": "undici",
@@ -756,12 +769,12 @@
       "total": 22
     },
     "dependencies": {
-      "prod": 32,
+      "prod": 31,
       "dev": 597,
       "optional": 34,
       "peer": 0,
       "peerOptional": 0,
-      "total": 628
+      "total": 627
     }
   }
 }
