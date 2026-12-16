@@ -37,14 +37,14 @@
   "eslint": {
     "current": "9.39.5",
     "wanted": "9.39.5",
-    "latest": "10.16.0",
+    "latest": "10.17.0",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/eslint"
   },
   "eslint-plugin-jsdoc": {
     "current": "61.7.1",
     "wanted": "61.7.1",
-    "latest": "65.7.5",
+    "latest": "65.8.4",
     "dependent": "AC-Github-Readme-Stats",
     "location": "/home/runner/work/AC-Github-Readme-Stats/AC-Github-Readme-Stats/node_modules/eslint-plugin-jsdoc"
   },

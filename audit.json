@@ -151,9 +151,7 @@
         "@jest/transform",
         "glob"
       ],
-      "effects": [
-        "@jest/core"
-      ],
+      "effects": [],
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/reporters"
@@ -336,6 +334,7 @@
         "jest-runner"
       ],
       "effects": [
+        "@jest/core",
         "jest-cli"
       ],
       "range": ">=30.5.0",
