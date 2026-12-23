@@ -151,9 +151,7 @@
         "@jest/transform",
         "glob"
       ],
-      "effects": [
-        "@jest/core"
-      ],
+      "effects": [],
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/reporters"
@@ -173,6 +171,22 @@
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/@jest/transform"
+      ],
+      "fixAvailable": true
+    },
+    "@types/jsdom": {
+      "name": "@types/jsdom",
+      "severity": "high",
+      "isDirect": false,
+      "via": [
+        "parse5"
+      ],
+      "effects": [
+        "jest-environment-jsdom"
+      ],
+      "range": "20.0.0 - 28.0.1",
+      "nodes": [
+        "node_modules/@types/jsdom"
       ],
       "fixAvailable": true
     },
@@ -247,23 +261,6 @@
           },
           "range": ">=13.0.5 <=14.0.5"
         },
-        {
-          "source": 1251594,
-          "name": "glob",
-          "dependency": "glob",
-          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
-          "severity": "moderate",
-          "cwe": [
-            "CWE-20",
-            "CWE-693"
-          ],
-          "cvss": {
-            "score": 0,
-            "vectorString": null
-          },
-          "range": "<=14.0.5"
-        },
         "minimatch"
       ],
       "effects": [
@@ -272,7 +269,7 @@
         "jest-runtime",
         "test-exclude"
       ],
-      "range": "<=14.0.5",
+      "range": "9.0.0 - 14.0.5",
       "nodes": [
         "node_modules/glob",
         "node_modules/test-exclude/node_modules/glob"
@@ -336,11 +333,27 @@
         "jest-runner"
       ],
       "effects": [
+        "@jest/core",
         "jest-cli"
       ],
       "range": ">=30.5.0",
       "nodes": [
         "node_modules/jest-config"
+      ],
+      "fixAvailable": true
+    },
+    "jest-environment-jsdom": {
+      "name": "jest-environment-jsdom",
+      "severity": "high",
+      "isDirect": true,
+      "via": [
+        "@types/jsdom",
+        "jsdom"
+      ],
+      "effects": [],
+      "range": ">=29.0.0-alpha.0",
+      "nodes": [
+        "node_modules/jest-environment-jsdom"
       ],
       "fixAvailable": true
     },
@@ -410,6 +423,22 @@
       ],
       "fixAvailable": true
     },
+    "jsdom": {
+      "name": "jsdom",
+      "severity": "high",
+      "isDirect": false,
+      "via": [
+        "parse5"
+      ],
+      "effects": [
+        "jest-environment-jsdom"
+      ],
+      "range": "20.0.0 - 27.0.0",
+      "nodes": [
+        "node_modules/jsdom"
+      ],
+      "fixAvailable": true
+    },
     "minimatch": {
       "name": "minimatch",
       "severity": "moderate",
@@ -457,6 +486,38 @@
         "node_modules/glob/node_modules/minimatch",
         "node_modules/test-exclude/node_modules/glob/node_modules/minimatch",
         "node_modules/test-exclude/node_modules/minimatch"
+      ],
+      "fixAvailable": true
+    },
+    "parse5": {
+      "name": "parse5",
+      "severity": "high",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1253787,
+          "name": "parse5",
+          "dependency": "parse5",
+          "title": "parse5: denial of service through incorrect low-surrogate pairing",
+          "url": "https://github.com/advisories/GHSA-wp8c-jm64-5g84",
+          "severity": "high",
+          "cwe": [
+            "CWE-248"
+          ],
+          "cvss": {
+            "score": 7.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+          },
+          "range": ">=7.0.0 <8.1.1"
+        }
+      ],
+      "effects": [
+        "@types/jsdom",
+        "jsdom"
+      ],
+      "range": "7.0.0 - 8.1.0",
+      "nodes": [
+        "node_modules/parse5"
       ],
       "fixAvailable": true
     },
@@ -764,9 +825,9 @@
       "info": 0,
       "low": 0,
       "moderate": 20,
-      "high": 2,
+      "high": 6,
       "critical": 0,
-      "total": 22
+      "total": 26
     },
     "dependencies": {
       "prod": 31,
